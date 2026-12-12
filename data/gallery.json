@@ -1,8 +1,8 @@
 {
   "images": [
-    { "src": "../images/logo.jpg", "alt": "Inside OKQA", "alt_ar": "داخل OKQA" },
-    { "src": "../images/logo.jpg", "alt": "Latte art", "alt_ar": "لاتيه آرت" },
-    { "src": "../images/logo.jpg", "alt": "Iced drinks", "alt_ar": "مشروبات مثلجة" },
-    { "src": "../images/logo.jpg", "alt": "Desserts", "alt_ar": "حلويات" }
+    { "src": "../images/cafeFront.jpg", "alt": "Inside OKQA", "alt_ar": "داخل OKQA" },
+    { "src": "", "alt": "Latte art", "alt_ar": "لاتيه آرت" },
+    { "src": "", "alt": "Iced drinks", "alt_ar": "مشروبات مثلجة" },
+    { "src": "", "alt": "Desserts", "alt_ar": "حلويات" }
   ]
 }

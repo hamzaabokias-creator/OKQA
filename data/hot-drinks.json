@@ -1,0 +1,27 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Latte",
+      "name_ar": "لاتيه",
+      "descreption": "Espresso with steamed milk.",
+      "descreption_ar": "إسبريسو مع حليب مبخّر.",
+      "Price": "25000",
+      "imgUrl": "../images/hot-drinks/latte.jfif",
+      "popular": true,
+      "images": [
+        "../images/hot-drinks/latte.jfif",
+        "../images/hot-drinks/mocha.jfif"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Cappuccino",
+      "name_ar": "كابتشينو",
+      "descreption": "Espresso with milk foam.",
+      "descreption_ar": "إسبريسو مع رغوة حليب.",
+      "Price": "25000",
+      "imgUrl": "../images/hot-drinks/mocha.jfif"
+    }
+  ]
+}

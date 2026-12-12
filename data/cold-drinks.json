@@ -1,6 +1,23 @@
 {
   "products": [
-    { "id": "1", "name": "Iced Coffee", "name_ar": "قهوة مثلجة", "descreption": "Cold brew over ice.", "descreption_ar": "قهوة باردة مع الثلج.", "Price": "28000", "imgUrl": "../images/logo.jpg", "popular": true },
-    { "id": "2", "name": "Matcha", "name_ar": "ماتشا", "descreption": "Iced matcha with milk.", "descreption_ar": "ماتشا مثلجة مع الحليب.", "Price": "32000", "imgUrl": "../images/logo.jpg" }
+    {
+      "id": "1",
+      "name": "Iced Coffee",
+      "name_ar": "قهوة مثلجة",
+      "descreption": "Cold brew over ice.",
+      "descreption_ar": "قهوة باردة مع الثلج.",
+      "Price": "28000",
+      "imgUrl": "../images/cold-drinks/iced-coffe.webp",
+      "popular": true
+    },
+    {
+      "id": "2",
+      "name": "Matcha",
+      "name_ar": "ماتشا",
+      "descreption": "Iced matcha with milk.",
+      "descreption_ar": "ماتشا مثلجة مع الحليب.",
+      "Price": "32000",
+      "imgUrl": "../images/cold-drinks/matcha.webp"
+    }
   ]
 }
