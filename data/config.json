@@ -1,0 +1,13 @@
+{
+  "brand": "okqa",
+  "defaultLang": "en",
+  "whatsappNumber": "963000000000",
+  "instagramUrl": "https://instagram.com/",
+  "messengerUrl": "",
+  "map": { "lat": 34.889, "lng": 35.8866, "url": "" },
+  "tablesCount": 12,
+  "openingHours": { "open": "08:00", "close": "00:00" },
+  "hoursText": { "en": "Daily 8am – 12am", "ar": "يومياً 8 ص – 12 م" },
+  "address": { "en": "Tartus, Syria", "ar": "طرطوس، سوريا" },
+  "price": { "divider": 100, "showOld": true }
+}

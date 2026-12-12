@@ -1,0 +1,6 @@
+{
+  "products": [
+    { "id": "1", "name": "Chocolate Cake", "name_ar": "كيك الشوكولا", "descreption": "Rich layered chocolate cake.", "descreption_ar": "كيك شوكولا غني بطبقات.", "Price": "30000", "imgUrl": "../images/logo.jpg", "popular": true },
+    { "id": "2", "name": "Waffles", "name_ar": "وافل", "descreption": "Warm waffles with toppings.", "descreption_ar": "وافل دافئ مع إضافات.", "Price": "35000", "imgUrl": "../images/logo.jpg" }
+  ]
+}

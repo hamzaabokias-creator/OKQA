@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Order | OKQA</title>
+  <link rel="icon" href="./images/logo.jpg">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-page="cart">
+  <header id="site-header"></header>
+
+  <section class="page-head wave-bottom">
+    <div class="wrap">
+      <a class="back" href="./menu.html"><i class="fa-solid fa-arrow-left flip"></i><span data-i18n="backMenu"></span></a>
+      <h1 data-i18n="cartTitle"></h1>
+      <p class="sub"><span id="c-count">0</span> <span data-i18n="items"></span></p>
+    </div>
+  </section>
+
+  <main class="wrap section narrow">
+    <div id="c-empty" class="card empty" hidden>
+      <i class="fa-solid fa-bag-shopping big"></i>
+      <h3 data-i18n="cartEmptyTitle"></h3>
+      <p data-i18n="cartEmptyText"></p>
+      <a class="btn" href="./menu.html" data-i18n="browseMenu"></a>
+    </div>
+
+    <div id="c-full" hidden>
+      <div id="c-items" class="btn-row"></div>
+      <div id="c-total" class="total"></div>
+
+      <div class="card">
+        <p><b><i class="fa-solid fa-chair"></i> <span data-i18n="chooseTable"></span></b></p>
+        <div id="c-tables" class="tables"></div>
+        <p id="c-err" class="err"></p>
+      </div>
+
+      <div class="btn-row" style="margin-top:1rem">
+        <button id="c-wa" class="btn btn--wa" type="button"><i class="fa-brands fa-whatsapp"></i><span data-i18n="orderWhatsapp"></span></button>
+        <button id="c-clear" class="btn btn--danger" type="button" data-i18n="clearCart"></button>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="./js/core.js"></script>
+</body>
+</html>

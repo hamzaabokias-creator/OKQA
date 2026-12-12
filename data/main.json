@@ -1,0 +1,8 @@
+{
+  "categories": [
+    { "id": "coffee", "name": "Coffee & Hot Drinks", "name_ar": "قهوة ومشروبات ساخنة", "image": "../images/logo.jpg", "file": "./data/coffee.json" },
+    { "id": "cold-drinks", "name": "Cold Drinks", "name_ar": "مشروبات باردة", "image": "../images/logo.jpg", "file": "./data/cold-drinks.json" },
+    { "id": "desserts", "name": "Desserts", "name_ar": "حلويات", "image": "../images/logo.jpg", "file": "./data/desserts.json" },
+    { "id": "food", "name": "Food", "name_ar": "طعام", "image": "../images/logo.jpg", "file": "./data/food.json" }
+  ]
+}

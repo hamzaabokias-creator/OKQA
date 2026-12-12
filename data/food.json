@@ -1,0 +1,6 @@
+{
+  "products": [
+    { "id": "1", "name": "Croissant", "name_ar": "كرواسان", "descreption": "Buttery and freshly baked.", "descreption_ar": "بالزبدة ومخبوز طازج.", "Price": "18000", "imgUrl": "../images/logo.jpg" },
+    { "id": "2", "name": "Cookies", "name_ar": "كوكيز", "descreption": "Soft chocolate chip cookies.", "descreption_ar": "كوكيز طرية برقائق الشوكولا.", "Price": "15000", "imgUrl": "../images/logo.jpg" }
+  ]
+}
